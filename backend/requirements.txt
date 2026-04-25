@@ -1,0 +1,27 @@
+# ==============================================
+# SIH Problem Statement Scraper + Agentic RAG
+# ==============================================
+
+# --- Phase 1: Web Scraping ---
+playwright>=1.50.0
+beautifulsoup4>=4.12.0
+lxml>=5.0.0
+
+# --- Phase 2: Embeddings & Vector Store ---
+sentence-transformers>=4.0.0
+chromadb>=0.5.0
+torch>=2.2.0
+
+# --- Phase 3: Agentic RAG ---
+google-genai>=1.10.0
+
+# --- Phase 4: API Server ---
+fastapi>=0.110.0
+uvicorn>=0.30.0
+pydantic>=2.10.0
+python-dotenv>=1.0.0
+
+# --- Utilities ---
+rich>=13.0.0
+supabase
+vecs  # optional, for vector search
